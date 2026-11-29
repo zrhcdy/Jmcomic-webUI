@@ -52,13 +52,13 @@
     --option-swatch: #f8bbd0;
 }
 [data-value="blue"]{
-    --option-swatch: #bcdcf5;
+    --option-swatch: #4f9be8;
 }
 [data-value="green"]{
-    --option-swatch: #bdebd5;
+    --option-swatch: #4cc496;
 }
 [data-value="purple"]{
-    --option-swatch: #d9c6f5;
+    --option-swatch: #a07de2;
 }
 [data-value="gray"]{
     --option-swatch: #b8b8b8;

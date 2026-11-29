@@ -9,7 +9,7 @@ class ComicDom {
         })
         return `
             <div class="comic-item">
-                <a class="cover" data-src="${jmApi.getCoverImageURL(comic.id)}" href="./chapter.html?id=${comic.id}" target="_blank" data-comic='${comicInfo}'>
+                <a class="cover" data-src="${jmApi.getCoverImageURL(comic.id)}" href="./chapter.html?id=${comic.id}" target="_blank" data-id=${comic.id} data-comic='${comicInfo}'>
                     <img alt="封面"/>
                 </a>
                 <h1 class="c-title">${comic.name}</h1>

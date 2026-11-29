@@ -8,12 +8,14 @@ export class RecommendationsManager {
     root = document.querySelector(".root");
     sectionObserver;
     secNavDom;
+    loadingIconDom = document.querySelector(".loading-icon");
     constructor() {}
     async init() {
         let promotionData = await jmApi.getPromotionContent();
         if (promotionData.length == 0) {
             throw new Error("暂无数据");
         }
+        this.loadingIconDom.style.display = "none";
         //忽略小说和禁漫书库板块
         promotionData = promotionData.slice(0, promotionData.length - 2);
 

@@ -83,223 +83,223 @@
 /* 蓝色主题 */
 .blue-theme {
     /* 基础颜色 */
-    --theme-bg: #ffffff;
-    --theme-text: #16232e;
-    --theme-text-strong: #2c3e50;
-    --theme-text-title: #4a90d9;
-    --theme-text-heading: #1f3a52;
-    --theme-text-option: #274b66;
+    --theme-bg: #101820;
+    --theme-text: #e8f0f7;
+    --theme-text-strong: #c9e0f5;
+    --theme-text-title: #6fb4f0;
+    --theme-text-heading: #e2eef9;
+    --theme-text-option: #cfe2f2;
     --theme-text-inverse: #ffffff;
-    --theme-text-on-accent: #eaf3fb;
-    --theme-logo: #2f6fa8;
+    --theme-text-on-accent: #0a1622;
+    --theme-logo: #8ec9f5;
 
     /* 主色 */
-    --theme-primary: #7fb8e8;
-    --theme-primary-light: #bcdcf5;
-    --theme-primary-lighter: #d5e9f8;
-    --theme-primary-soft: #dcebfa;
-    --theme-primary-wash: #cde2f7;
-    --theme-card-bg: #eef6fd;
-    --theme-menu-bg: #f8fbfe;
+    --theme-primary: #4787c9;
+    --theme-primary-light: #1a2c42;
+    --theme-primary-lighter: #16283c;
+    --theme-primary-soft: #1d3350;
+    --theme-primary-wash: #1a2e47;
+    --theme-card-bg: #131e2b;
+    --theme-menu-bg: #101a25;
 
     /* 强调色 */
-    --theme-accent: #3b8ede;
-    --theme-accent-light: #5fa6e8;
-    --theme-accent-soft: #4f9ce5;
-    --theme-accent-main: #4a97e2;
-    --theme-accent-pale: #9cc9f0;
-    --theme-accent-muted: #a8cdf2;
-    --theme-accent-bright: #4f9ce5;
-    --theme-accent-strong: #0066cc;
-    --theme-accent-deep: #014a80;
+    --theme-accent: #3d8ed6;
+    --theme-accent-light: #1f4a70;
+    --theme-accent-soft: #5aa6e8;
+    --theme-accent-main: #4f9be8;
+    --theme-accent-pale: #245a8a;
+    --theme-accent-muted: #8fb3d1;
+    --theme-accent-bright: #3d86cc;
+    --theme-accent-strong: #7dc4ff;
+    --theme-accent-deep: #9ed0f8;
 
     /* 渐变色 */
-    --theme-gradient-end: #b7d6f0;
+    --theme-gradient-end: #17304a;
 
     /* 边框线条 */
-    --theme-border: #4a90d9;
-    --theme-border-light: #a8cdf2;
-    --theme-title-underline: #7fb2e0;
+    --theme-border: #3d86cc;
+    --theme-border-light: #23425f;
+    --theme-title-underline: #2b5378;
 
     /* 背景色 */
-    --theme-banner-bg: #22384d;
-    --theme-neutral-bg: #eef2f5;
-    --theme-image-bg: #8f9aa3;
+    --theme-banner-bg: #0a1219;
+    --theme-neutral-bg: #1c2530;
+    --theme-image-bg: #3a4550;
 
     /* 阴影 */
-    --theme-shadow: #b8d4ea;
-    --theme-shadow-strong: #3d5a72;
+    --theme-shadow: #1b3247;
+    --theme-shadow-strong: #000000;
 
     /* 遮罩与半透明 */
-    --theme-overlay: rgba(0, 0, 0, 0.5);
-    --theme-overlay-strong: rgba(0, 0, 0, 0.6);
-    --theme-overlay-gradient: rgba(0, 0, 0, 0.8);
-    --theme-loading-overlay: rgba(122, 132, 138, 0.5);
-    --theme-input-bg: rgba(255, 255, 255, 0.5);
+    --theme-overlay: rgba(0, 0, 0, 0.7);
+    --theme-overlay-strong: rgba(0, 0, 0, 0.75);
+    --theme-overlay-gradient: rgba(0, 0, 0, 0.9);
+    --theme-loading-overlay: rgba(0, 0, 0, 0.6);
+    --theme-input-bg: rgba(255, 255, 255, 0.12);
 
     /* 加载动画 */
-    --theme-loading: rgb(77, 147, 228);
-    --theme-loading-shadow: #5e9cff;
-    --theme-loading-bg: #3875d8;
-    --theme-loading-glow: #5e7efc;
+    --theme-loading: rgb(61, 134, 204);
+    --theme-loading-shadow: #4f9be8;
+    --theme-loading-bg: #2c6aa3;
+    --theme-loading-glow: #5aa6e8;
 
     /* 状态色 */
-    --theme-warning: #ff9900;
-    --theme-warning-bg: rgb(255, 223, 174);
-    --theme-danger: #b20e0e;
+    --theme-warning: #ffb340;
+    --theme-warning-bg: rgb(120, 85, 40);
+    --theme-danger: #ff6b6b;
 
     /* 进度条 */
-    --theme-progress-bg: #b4d5fe;
-    --theme-progress-border: #84a9ff;
-    --theme-progress-frame: #000000;
+    --theme-progress-bg: #1f4a70;
+    --theme-progress-border: #4f9be8;
+    --theme-progress-frame: #e8f0f7;
 }
 
 /* 绿色主题 */
 .green-theme {
     /* 基础颜色 */
-    --theme-bg: #ffffff;
-    --theme-text: #16261d;
-    --theme-text-strong: #2a4736;
-    --theme-text-title: #35a86b;
-    --theme-text-heading: #1d4030;
-    --theme-text-option: #245040;
+    --theme-bg: #0f1a15;
+    --theme-text: #e6f3ec;
+    --theme-text-strong: #c4e8d6;
+    --theme-text-title: #5fd0a0;
+    --theme-text-heading: #dff2e8;
+    --theme-text-option: #c8e6d8;
     --theme-text-inverse: #ffffff;
-    --theme-text-on-accent: #e9f8f0;
-    --theme-logo: #2b7d54;
+    --theme-text-on-accent: #08160f;
+    --theme-logo: #8ce0bb;
 
     /* 主色 */
-    --theme-primary: #7ed3a8;
-    --theme-primary-light: #bdebd5;
-    --theme-primary-lighter: #d6f2e3;
-    --theme-primary-soft: #dcf5e8;
-    --theme-primary-wash: #cdeadb;
-    --theme-card-bg: #eefaf3;
-    --theme-menu-bg: #f8fdfa;
+    --theme-primary: #35996e;
+    --theme-primary-light: #16362a;
+    --theme-primary-lighter: #123026;
+    --theme-primary-soft: #17392d;
+    --theme-primary-wash: #143328;
+    --theme-card-bg: #101f19;
+    --theme-menu-bg: #0d1a14;
 
     /* 强调色 */
-    --theme-accent: #2fae72;
-    --theme-accent-light: #54c48e;
-    --theme-accent-soft: #45bd85;
-    --theme-accent-main: #40b881;
-    --theme-accent-pale: #96dcba;
-    --theme-accent-muted: #a6e0c4;
-    --theme-accent-bright: #45bd85;
-    --theme-accent-strong: #00874d;
-    --theme-accent-deep: #03663c;
+    --theme-accent: #2f9a70;
+    --theme-accent-light: #1b4d39;
+    --theme-accent-soft: #5fd0a0;
+    --theme-accent-main: #4cc496;
+    --theme-accent-pale: #245e47;
+    --theme-accent-muted: #8fbfa9;
+    --theme-accent-bright: #2f9a70;
+    --theme-accent-strong: #7fe6b8;
+    --theme-accent-deep: #a8f0d0;
 
     /* 渐变色 */
-    --theme-gradient-end: #b7e8cd;
+    --theme-gradient-end: #12362a;
 
     /* 边框线条 */
-    --theme-border: #35a86b;
-    --theme-border-light: #a6e0c4;
-    --theme-title-underline: #79cf9f;
+    --theme-border: #2f9a70;
+    --theme-border-light: #1f4a38;
+    --theme-title-underline: #2b5c47;
 
     /* 背景色 */
-    --theme-banner-bg: #1e3d2c;
-    --theme-neutral-bg: #eef2ef;
-    --theme-image-bg: #93a09a;
+    --theme-banner-bg: #08130e;
+    --theme-neutral-bg: #1a2620;
+    --theme-image-bg: #38443e;
 
     /* 阴影 */
-    --theme-shadow: #b6e3cb;
-    --theme-shadow-strong: #3a6a52;
+    --theme-shadow: #1a3a2c;
+    --theme-shadow-strong: #000000;
 
     /* 遮罩与半透明 */
-    --theme-overlay: rgba(0, 0, 0, 0.5);
-    --theme-overlay-strong: rgba(0, 0, 0, 0.6);
-    --theme-overlay-gradient: rgba(0, 0, 0, 0.8);
-    --theme-loading-overlay: rgba(126, 138, 130, 0.5);
-    --theme-input-bg: rgba(255, 255, 255, 0.5);
+    --theme-overlay: rgba(0, 0, 0, 0.7);
+    --theme-overlay-strong: rgba(0, 0, 0, 0.75);
+    --theme-overlay-gradient: rgba(0, 0, 0, 0.9);
+    --theme-loading-overlay: rgba(0, 0, 0, 0.6);
+    --theme-input-bg: rgba(255, 255, 255, 0.12);
 
     /* 加载动画 */
-    --theme-loading: rgb(77, 228, 147);
-    --theme-loading-shadow: #5eff9c;
-    --theme-loading-bg: #38d875;
-    --theme-loading-glow: #5efc7e;
+    --theme-loading: rgb(47, 154, 112);
+    --theme-loading-shadow: #4cc496;
+    --theme-loading-bg: #217a55;
+    --theme-loading-glow: #5fd0a0;
 
     /* 状态色 */
-    --theme-warning: #ff9900;
-    --theme-warning-bg: rgb(255, 223, 174);
-    --theme-danger: #b20e0e;
+    --theme-warning: #ffb340;
+    --theme-warning-bg: rgb(120, 85, 40);
+    --theme-danger: #ff6b6b;
 
     /* 进度条 */
-    --theme-progress-bg: #b4feda;
-    --theme-progress-border: #84ffb4;
-    --theme-progress-frame: #000000;
+    --theme-progress-bg: #1b4d39;
+    --theme-progress-border: #4cc496;
+    --theme-progress-frame: #e6f3ec;
 }
 
 /* 紫色主题 */
 .purple-theme {
     /* 基础颜色 */
-    --theme-bg: #ffffff;
-    --theme-text: #221a2e;
-    --theme-text-strong: #3c2f50;
-    --theme-text-title: #8a5cd9;
-    --theme-text-heading: #382a52;
-    --theme-text-option: #4a3666;
+    --theme-bg: #14101d;
+    --theme-text: #eee9f7;
+    --theme-text-strong: #d8ccf0;
+    --theme-text-title: #b08aee;
+    --theme-text-heading: #e8e0f7;
+    --theme-text-option: #d6c9ef;
     --theme-text-inverse: #ffffff;
-    --theme-text-on-accent: #f3eafb;
-    --theme-logo: #6b3fa8;
+    --theme-text-on-accent: #100a1c;
+    --theme-logo: #c4a4f5;
 
     /* 主色 */
-    --theme-primary: #b18fe8;
-    --theme-primary-light: #d9c6f5;
-    --theme-primary-lighter: #e6daf8;
-    --theme-primary-soft: #e9dffa;
-    --theme-primary-wash: #ded0f7;
-    --theme-card-bg: #f4eefd;
-    --theme-menu-bg: #faf8fe;
+    --theme-primary: #7d5cbd;
+    --theme-primary-light: #261c3c;
+    --theme-primary-lighter: #221830;
+    --theme-primary-soft: #2e2247;
+    --theme-primary-wash: #2a1f41;
+    --theme-card-bg: #191325;
+    --theme-menu-bg: #150f1f;
 
     /* 强调色 */
-    --theme-accent: #8a4ede;
-    --theme-accent-light: #a06fe8;
-    --theme-accent-soft: #9663e5;
-    --theme-accent-main: #925ee2;
-    --theme-accent-pale: #c4a3f0;
-    --theme-accent-muted: #cbaff2;
-    --theme-accent-bright: #9663e5;
-    --theme-accent-strong: #6600cc;
-    --theme-accent-deep: #4a0180;
+    --theme-accent: #8a63d4;
+    --theme-accent-light: #3d2c60;
+    --theme-accent-soft: #b491ee;
+    --theme-accent-main: #a07de2;
+    --theme-accent-pale: #4c3878;
+    --theme-accent-muted: #a89cc2;
+    --theme-accent-bright: #8a63d4;
+    --theme-accent-strong: #c4a4f5;
+    --theme-accent-deep: #dcc8fb;
 
     /* 渐变色 */
-    --theme-gradient-end: #d0b7f0;
+    --theme-gradient-end: #2b1e47;
 
     /* 边框线条 */
-    --theme-border: #8a5cd9;
-    --theme-border-light: #cbaff2;
-    --theme-title-underline: #a97fe0;
+    --theme-border: #8a63d4;
+    --theme-border-light: #3d2c60;
+    --theme-title-underline: #4a3870;
 
     /* 背景色 */
-    --theme-banner-bg: #30224d;
-    --theme-neutral-bg: #f0eef5;
-    --theme-image-bg: #9a93a3;
+    --theme-banner-bg: #0b0712;
+    --theme-neutral-bg: #221c2c;
+    --theme-image-bg: #453f52;
 
     /* 阴影 */
-    --theme-shadow: #cbb6ea;
-    --theme-shadow-strong: #5a3d72;
+    --theme-shadow: #2a1f40;
+    --theme-shadow-strong: #000000;
 
     /* 遮罩与半透明 */
-    --theme-overlay: rgba(0, 0, 0, 0.5);
-    --theme-overlay-strong: rgba(0, 0, 0, 0.6);
-    --theme-overlay-gradient: rgba(0, 0, 0, 0.8);
-    --theme-loading-overlay: rgba(132, 122, 138, 0.5);
-    --theme-input-bg: rgba(255, 255, 255, 0.5);
+    --theme-overlay: rgba(0, 0, 0, 0.7);
+    --theme-overlay-strong: rgba(0, 0, 0, 0.75);
+    --theme-overlay-gradient: rgba(0, 0, 0, 0.9);
+    --theme-loading-overlay: rgba(0, 0, 0, 0.6);
+    --theme-input-bg: rgba(255, 255, 255, 0.12);
 
     /* 加载动画 */
-    --theme-loading: rgb(147, 77, 228);
-    --theme-loading-shadow: #9c5eff;
-    --theme-loading-bg: #7538d8;
-    --theme-loading-glow: #7e5efc;
+    --theme-loading: rgb(138, 99, 212);
+    --theme-loading-shadow: #a07de2;
+    --theme-loading-bg: #6d47b5;
+    --theme-loading-glow: #b491ee;
 
     /* 状态色 */
-    --theme-warning: #ff9900;
-    --theme-warning-bg: rgb(255, 223, 174);
-    --theme-danger: #b20e0e;
+    --theme-warning: #ffb340;
+    --theme-warning-bg: rgb(120, 85, 40);
+    --theme-danger: #ff6b6b;
 
     /* 进度条 */
-    --theme-progress-bg: #dab4fe;
-    --theme-progress-border: #b484ff;
-    --theme-progress-frame: #000000;
+    --theme-progress-bg: #3d2c60;
+    --theme-progress-border: #a07de2;
+    --theme-progress-frame: #eee9f7;
 }
 
 /* 橙色主题 */
