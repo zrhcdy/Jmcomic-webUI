@@ -73,9 +73,6 @@ class ChapterPage {
             (chapter) => {
                 this.comicImageManager = new ComicImageManager();
                 this.comicImageManager.init(chapter);
-                if(chapter.images.length === 0){
-                    this.#showError(".comic-img-cr", "服务器出错", "章节图片为空，请刷新网页或等待一会儿重试（这不是你的问题，也不是我的问题）");
-                }
             },
             (err) => this.#showError(".comic-img-cr", "章节图片加载失败", err),
         );

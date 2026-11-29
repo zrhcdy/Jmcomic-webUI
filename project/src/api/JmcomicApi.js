@@ -8,7 +8,8 @@ const REQUEST_ATTEMPTS = 3;
 const RETRY_DELAY = 400;
 /** 重试时最多还试几条线路 */
 const RETRY_SERVER_COUNT = 2;
-
+/**  chapter返回的图集长度为0时重试的次数 */
+const RETRY_CHAPTER_COUNT = 6;
 /**
  * 禁漫天堂API类
  * 提供对禁漫天堂API的各种操作接口
@@ -151,13 +152,10 @@ class JmcomicApi {
         );
         const text = await resp.text();
         const servers = crypto.decryptCurrentApi(text).Server;
-        cacheManager.setCache(
-            "apiCache",
-            {
-                date: new Date().toDateString(),
-                data: servers,
-            },
-        );
+        cacheManager.setCache("apiCache", {
+            date: new Date().toDateString(),
+            data: servers,
+        });
         return servers;
     }
 
@@ -409,13 +407,10 @@ class JmcomicApi {
             page: 1,
         });
         // 将数据保存到本地存储中，以日期为标识进行缓存
-        cacheManager.setCache(
-            "promoteCache",
-            {
-                date: new Date().toDateString(),
-                data,
-            },
-        );
+        cacheManager.setCache("promoteCache", {
+            date: new Date().toDateString(),
+            data,
+        });
 
         return data;
     }
@@ -436,10 +431,28 @@ class JmcomicApi {
      * @param {string|number} comicId - 章节ID
      * @returns {Promise<Object>} 章节信息，包含图片列表等字段
      */
-    async getComicChapter(comicId) {
-        return this.#request(this.API.getComicChapter, {
-            id: comicId,
-        });
+    async getComicChapter(comicId, signal = null) {
+        let lastChapter = null;
+        for (let i = 0; i < RETRY_CHAPTER_COUNT; i++) {
+            lastChapter = await this.#request(
+                this.API.getComicChapter,
+                { id: comicId },
+                signal,
+                // 空图集不是网络故障，没必要一次打满所有服务器
+                i === 0 ? 5 : 2,
+            );
+            if (
+                Array.isArray(lastChapter?.images) &&
+                lastChapter.images.length > 0
+            ) {
+                return lastChapter;
+            }
+            // 最后一次不再等待
+            if (i < RETRY_CHAPTER_COUNT - 1) await this.#sleep(RETRY_DELAY);
+        }
+        throw new Error(
+            `章节 ${comicId} 的图片列表为空（已尝试 ${RETRY_CHAPTER_COUNT} 次）`,
+        );
     }
 
     /**
