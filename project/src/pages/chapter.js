@@ -40,7 +40,7 @@ class ChapterPage {
         await jmApi.init();
 
         let history = cacheManager.history || [];
-        
+
         this.switchServerBtnManager = new SwitchServerBtnManager();
         this.downloadBtnManager = new DownloadBtnManager();
         this.switchServerBtnManager.init();
@@ -146,9 +146,8 @@ class ChapterPage {
     #showError(selector, title, err) {
         const container = document.querySelector(selector);
         if (!container) return;
-        container.insertAdjacentHTML(
-            "beforeend",
-            errorDom.createErrorDom(`${title}：${err?.message ?? String(err)}`),
+        container.innerHTML = errorDom.createErrorDom(
+            `${title}：${err?.message ?? String(err)}`,
         );
     }
 }

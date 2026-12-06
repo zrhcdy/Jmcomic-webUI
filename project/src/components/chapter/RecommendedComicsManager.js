@@ -1,4 +1,5 @@
 import { jmApi } from "../../api/JmcomicApi.js";
+import { lazyLoader } from "../../dom/LazyLoader.js";
 
 export class RecommendationsComicManager {
     album;
@@ -16,13 +17,16 @@ export class RecommendationsComicManager {
         this.recommendedComicsCrDom.innerHTML = this.album.related_list
             .map((data) => this.#getRCItemHTML(data))
             .join("");
+        for(let cover of this.recommendedComicsCrDom.querySelectorAll(".item-cover")){
+            lazyLoader.addCover(cover)
+        }
         this.#addClickEvent();
     }
     #getRCItemHTML(data) {
         return `
         <div class="rc-item" data-cid="${data.id}">
-            <div class="item-cover">
-                <img src="${jmApi.getCoverImageURL(data.id)}" alt="1" />
+            <div class="item-cover" data-src="${jmApi.getCoverImageURL(data.id)}" data-id="${data.id}">
+                <img alt="封面" />
             </div>
             <div class="item-info">
                 <h1 class="item-title">${data.name}</h1>

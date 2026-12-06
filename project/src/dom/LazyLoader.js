@@ -22,6 +22,7 @@ class LazyLoader {
         this.observer.observe(coverEle)
         let img=coverEle.children[0]
         let retryCount=0
+        img.style.visibility="hidden"
         img.onerror=()=>{
             img.src = null;
             img.src = coverEle.dataset.id?jmApi.getCoverImageURL(coverEle.dataset.id,retryCount):coverEle.dataset.src;
@@ -34,6 +35,7 @@ class LazyLoader {
         img.onload=()=>{
             img.onerror=null
             img.onload=null
+            img.style.visibility="visible"
         }
     }
     clear(){

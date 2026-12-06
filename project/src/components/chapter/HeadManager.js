@@ -13,7 +13,7 @@ export class HeadManager {
     }
 
     preload(album){
-        const cover = this.headDom.querySelector(".cover");
+        const cover = this.headDom.querySelector(".cover")
         cover.children[0].src = jmApi.getCoverImageURL(album.id);
 
         const title = this.headDom.querySelector(".title");
@@ -53,7 +53,7 @@ export class HeadManager {
     #setAlbum() {
         const cover = this.headDom.querySelector(".cover");
         cover.children[0].src = jmApi.getCoverImageURL(this.album.id);
-
+        
         const title = this.headDom.querySelector(".title");
         title.textContent = this.album.name;
 

@@ -18,6 +18,7 @@ export class SeriesManager {
     init(album) {
         this.album = album;
         if (album.series.length) {
+            this.seriesnDom.parentNode.style.display = "block";
             this.seriesnDom.innerHTML = album.series
                 .map((s, i) => {
                     return `<a class="series-item" href="./chapter.html?id=${s.id}">章节${i + 1}</a>`;
@@ -28,8 +29,6 @@ export class SeriesManager {
                 this.seriesnDom.classList.toggle("show-more");
                 lockBtn.style.display = "none";
             });
-        } else {
-            this.seriesnDom.parentNode.style.display = "none";
         }
 
         let fi = album.series.findIndex((s) => s.id == album.id);

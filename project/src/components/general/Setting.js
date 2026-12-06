@@ -2,7 +2,7 @@ class Setting {
     // 配置项
     #options = {
         using_imgserver_index: {
-            value: ["1", "5"], //改为使用数组
+            value: ["0"], //改为使用数组
             validValues: ["0", "1", "2", "3", "4", "5"],
             type: "array",
         },

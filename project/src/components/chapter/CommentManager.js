@@ -23,6 +23,9 @@ export class CommentManager {
     }
     init(album) {
         this.album = album;
+        if(album.comment_total<=0)return
+        
+        this.commentDom.style.display = "block";
         this.scrollContainer.init();
         this.scrollContainer.maxPageIndex = Math.ceil(album.comment_total / 10);
         this.commentTitleDom.textContent = `评论(${album.comment_total}):`;
